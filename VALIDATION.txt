@@ -1,0 +1,31 @@
+FINAL PACKAGE VALIDATION
+
+Mozilla web-ext lint on all three final XPI contents:
+Lite public 0.1.0: 0 errors / 0 warnings / 0 notices.
+Lite private 0.1.1: 0 errors / 0 warnings / 0 notices.
+Window Lock 3.0: 0 errors / 0 warnings / 0 notices.
+No recognized bundled JS libraries or detected minified files.
+ZIP integrity and SHA-256 checks; public/private identical except version.
+Lite executable and UI files are byte-identical to attached 0.2.6.
+
+21 model and routing tests passed (17 existing model + 4 new routing).
+New tests exercise Lite priority, original-only fallback, wrong-target
+write prevention, failed-write no retry, rejecting unrelated sender IDs
+and unavailable main state. Both active targets are simulated in tests,
+not run together on real browser windows.
+
+Actual Firefox Developer Edition 163 integration, isolated profiles:
+* Original Window Stash public 0.2.4 + Window Lock 3.0: PASS.
+  Actual popup toggles all/current/none; actual toolbar title matches.
+* Lite private 0.1.1 + Window Lock 3.0: PASS.
+  Actual popup messages/toolbar titles; reorder; explicit/native deletion
+  and recovery; counter closes/recreates; window close and Master reopen.
+* Lite public 0.1.0: Open All confirmation, cancel/confirm, no duplicates,
+  preserves target and other windows, counter disappears: PASS.
+* Original 0.2.4 export to Lite public 0.1.0 under the final new ID:
+  PASS; new IDs, order, pins, custom titles, containers, lock modes,
+  deleted history, settings, counter recreation and full browser restart.
+No live Mozilla review or signing was run. Exact user's browser and
+Android not tested; RAM not benchmarked. The new ID requires migration
+via export/import. Do not run both stash engines in the same profile
+at the same time. Maintain external backups.

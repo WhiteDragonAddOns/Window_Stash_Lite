@@ -1,0 +1,53 @@
+PUBLIC — WINDOW STASH LITE 0.1.0
+Version/Release Notes:
+Initial public version of Window Stash Lite, a native JavaScript, HTML and
+CSS window-based tab manager. Includes automatic per-window stashing,
+a blue native collapsed tab-group count, bulk restore with confirmation,
+portable import/export, deleted-item recovery, backup snapshots, responsive
+light/dark UI and optional Window Lock 3.0 compatibility.
+
+Notes for Reviewers:
+This is a new add-on ID (window-stash-lite@window-stash.addon) for the native
+rewrite of Window Stash. The complete editable source is directly inside
+the submitted XPI; no build step, bundler, compilation, minification or
+dependencies. Desktop Firefox is intended. No account or external service
+is needed. The optional companion Window Lock 3.0 uses the existing
+lock-mode communication protocol. Test with disposable web tabs: stash
+and close inactive tabs, observe the blue counter, open all with confirmation,
+switch Firefox's theme, export/import and test recovery. Existing users
+must export/import because the extension ID differs from the original.
+Project repository: https://github.com/WhiteDragonAddOns/Window-Stash
+Exact version source: contained in the submitted XPI.
+
+MAIN PRIVATE — WINDOW STASH LITE 0.1.1
+Version/Release Notes:
+Self-distributed build of Window Stash Lite. Identical functionality and
+extension ID to public 0.1.0; only the manifest version differs.
+
+Notes for Reviewers:
+Unlisted counterpart of Window Stash Lite 0.1.0. Same complete readable
+native JavaScript, HTML and CSS source in the XPI. No build steps, bundled
+dependencies, compilation, or minification. Optional Window Lock 3.0
+integration, automatic per-window stashing, local backup/import and
+restore. No external account or service is required.
+Project repository: https://github.com/WhiteDragonAddOns/Window-Stash
+Exact version source: contained in the submitted XPI.
+
+WINDOW LOCK 3.0
+Version/Release Notes:
+Adds support for both Window Stash and the new Window Stash Lite extension.
+Automatically detects the enabled compatible add-on, prefers Lite when
+both respond, and identifies the connection in the popup. Retains
+per-window lock modes and toolbar icons. No additional permissions.
+
+Notes for Reviewers:
+This updates the existing Window Lock extension (same ID). It sends only
+read-only discovery/lock-mode queries and user-requested lock-mode changes
+to the two explicit supported extension IDs. Only one main add-on receives
+each change; no failed write is redirected to another extension. The
+companion verifies sender IDs for external status notifications. It does
+not access stash contents, use remote services or add permissions.
+To test, enable either Window Stash or Window Stash Lite (not both), open
+the companion popup, and toggle the two lock options. All executable
+source is directly readable in the XPI with no build step.
+Project repository: https://github.com/WhiteDragonAddOns/Window-Stash
