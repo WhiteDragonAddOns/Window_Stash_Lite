@@ -8,7 +8,7 @@ Window Stash Lite is a complete architectural rewrite of the original Window Sta
 
 | Component | Version | Source |
 |---|---|---|
-| Window Stash Lite (public) | 0.1.0 | [Source ZIP](window-stash-lite-source-0.1.0.zip) |
+| Window Stash Lite (public) | 0.1.0 | [Source ZIP](window-stash-lite-source-0.1.2.zip) |
 | Window Lock (optional companion) | 3.0 | [Source ZIP](window-lock-source-3.0.zip) |
 | Window Stash Lite (personal/unlisted) | 0.1.1 | [Source ZIP](window-stash-lite-private-source-0.1.1.zip) |
 
