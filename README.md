@@ -8,17 +8,17 @@ Window Stash Lite is a complete architectural rewrite of the original Window Sta
 
 | Component | Version | Source |
 |---|---|---|
-| Window Stash Lite | 0.2.2 | [Source ZIP](Window-Stash-Lite-Public-0.2.2.zip) |
-| Window Lock | 4.0 | [Source ZIP](Public-window-lock-source-4.0.zip) |
-| Closing Windows | 0.1.0 | [Source ZIP](Public-closing-windows-source-0.1.0.zip) |
+| Window Stash Lite (Main) | 0.2.2 | [Source ZIP](Window-Stash-Lite-Public-0.2.2.zip) |
+| Window Lock (Companion) | 4.0 | [Source ZIP](Public-window-lock-source-4.0.zip) |
+| Closing Windows (Companion) | 0.1.0 | [Source ZIP](Public-closing-windows-source-0.1.0.zip) |
 
 ## Testing Releases (Private/Unlisted)
 
 | Component | Version | Source |
 |---|---|---|
-| Window Stash Lite | 0.2.3 | [Source ZIP](Window-Stash-Lite-Private-0.2.3.zip) |
-| Window Lock | 4.1 | [Source ZIP](Private-window-lock-source-4.1.zip) |
-| Closing Windows | 0.1.1 | [Source ZIP](Private-closing-windows-source-0.1.1.zip) |
+| Window Stash Lite (Main) | 0.2.3 | [Source ZIP](Window-Stash-Lite-Private-0.2.3.zip) |
+| Window Lock (Companion) | 4.1 | [Source ZIP](Private-window-lock-source-4.1.zip) |
+| Closing Windows (Companion) | 0.1.1 | [Source ZIP](Private-closing-windows-source-0.1.1.zip) |
 
 The production and testing editions of Window Stash Lite share the same extension ID and functional codebase. Different version numbers distinguish the distributions.
 
