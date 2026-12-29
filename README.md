@@ -8,11 +8,14 @@ Window Stash Lite is a complete architectural rewrite of the original Window Sta
 
 | Component | Version | Source |
 |---|---|---|
-| Window Stash Lite (public) | 0.1.2 | [Source ZIP](window-stash-lite-source-0.1.2.zip) |
-| Window Lock (optional companion) | 3.0 | [Source ZIP](window-lock-source-3.0.zip) |
-| Window Stash Lite (personal/unlisted) | 0.1.1 | [Source ZIP](window-stash-lite-private-source-0.1.1.zip) |
+| Window Stash Lite (public) | 0.2.2 | [Source ZIP](Window-Stash-Lite-Public-0.2.2.zip) |
+| Window Stash Lite (personal/unlisted) | 0.2.3 | [Source ZIP](Window-Stash-Lite-Private-0.2.3.zip) |
+| Window Lock (public companion) | 4.0 | [Source ZIP](Public-window-lock-source-4.0.zip) |
+| Window Lock (personal/unlisted) | 4.1 | [Source ZIP](Private-window-lock-source-4.1.zip) |
+| Closing Windows (public companion) | 0.1.0 | [Source ZIP](Public-closing-windows-source-0.1.0.zip) |
+| Closing Windows (personal/unlisted) | 0.1.1 | [Source ZIP](Private-closing-windows-source-0.1.1.zip) |
 
-The public and unlisted Window Stash Lite editions share the same extension ID and functional codebase. The version numbers distinguish the public and personal distributions.
+The public and unlisted Window Stash Lite editions share the same extension ID and functional codebase. Different version numbers distinguish the public and personal distributions.
 
 Source availability does not indicate Mozilla approval or signing.
 
