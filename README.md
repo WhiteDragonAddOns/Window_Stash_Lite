@@ -4,18 +4,23 @@ Window Stash Lite is a lightweight Firefox extension for window-based tab manage
 
 Window Stash Lite is a complete architectural rewrite of the original Window Stash extension, developed using plain JavaScript, HTML and CSS.
 
-## Current source releases
+## Production Releases (Public)
 
 | Component | Version | Source |
 |---|---|---|
-| Window Stash Lite (public) | 0.2.2 | [Source ZIP](Window-Stash-Lite-Public-0.2.2.zip) |
-| Window Stash Lite (personal/unlisted) | 0.2.3 | [Source ZIP](Window-Stash-Lite-Private-0.2.3.zip) |
-| Window Lock (public companion) | 4.0 | [Source ZIP](Public-window-lock-source-4.0.zip) |
-| Window Lock (personal/unlisted) | 4.1 | [Source ZIP](Private-window-lock-source-4.1.zip) |
-| Closing Windows (public companion) | 0.1.0 | [Source ZIP](Public-closing-windows-source-0.1.0.zip) |
-| Closing Windows (personal/unlisted) | 0.1.1 | [Source ZIP](Private-closing-windows-source-0.1.1.zip) |
+| Window Stash Lite | 0.2.2 | [Source ZIP](Window-Stash-Lite-Public-0.2.2.zip) |
+| Window Lock | 4.0 | [Source ZIP](Public-window-lock-source-4.0.zip) |
+| Closing Windows | 0.1.0 | [Source ZIP](Public-closing-windows-source-0.1.0.zip) |
 
-The public and unlisted Window Stash Lite editions share the same extension ID and functional codebase. Different version numbers distinguish the public and personal distributions.
+## Testing Releases (Private/Unlisted)
+
+| Component | Version | Source |
+|---|---|---|
+| Window Stash Lite | 0.2.3 | [Source ZIP](Window-Stash-Lite-Private-0.2.3.zip) |
+| Window Lock | 4.1 | [Source ZIP](Private-window-lock-source-4.1.zip) |
+| Closing Windows | 0.1.1 | [Source ZIP](Private-closing-windows-source-0.1.1.zip) |
+
+The production and testing editions of Window Stash Lite share the same extension ID and functional codebase. Different version numbers distinguish the distributions.
 
 Source availability does not indicate Mozilla approval or signing.
 
